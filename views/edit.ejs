@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Edit Employee</title>
+  <link rel="stylesheet" href="/assets/styles/style.css">
+</head>
+<body>
+
+<%- include('partials/navbar') %>
+
+<h2>Edit Employee</h2>
+
+<form method="POST" action="/edit/<%= employee.id %>">
+  <input type="text" name="name" value="<%= employee.name %>" required>
+  <input type="text" name="designation" value="<%= employee.designation %>" required>
+  <input type="text" name="location" value="<%= employee.location %>" required>
+  <input type="number" name="salary" value="<%= employee.salary %>" required>
+
+  <button type="submit">Update Employee</button>
+</form>
+
+</body>
+</html>
